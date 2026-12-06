@@ -82,10 +82,10 @@ animal-expert-system/
 ### 1. 安装
 
 ```bash
-git clone https://github.com/<your-username>/animal-expert-system.git
+git clone https://github.com/Waldo0926/animal-expert-system.git
 cd animal-expert-system
 python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\\Scripts\\activate
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -e .
 ```
 
