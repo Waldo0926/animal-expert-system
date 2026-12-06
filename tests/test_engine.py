@@ -25,7 +25,8 @@ class ForwardChainingEngineTests(unittest.TestCase):
         self.assert_identifies([1, 6, 12, 14], 26)
 
     def test_giraffe(self):
-        self.assert_identifies([2, 10, 13, 15, 16], 27)
+        self.assert_identifies([1, 10, 12, 13, 15, 16], 27)
+        self.assert_identifies([2, 10, 12, 13, 15, 16], 27)
 
     def test_zebra(self):
         self.assert_identifies([1, 10, 14], 28)
